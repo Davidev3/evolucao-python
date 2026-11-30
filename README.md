@@ -29,3 +29,15 @@ O arquivo `05-utilitarios/notificacao_windows.py` depende do pacote `winotify` e
 Este é um registro de estudos em andamento. Por exemplo, `02-condicionais-e-dicionarios/condicionais_e_adivinhacao.py` ainda tem um `break` fora de um laço e não compila. Há também exemplos com erros de execução ou fluxos incompletos. Eles estão aqui para mostrar o processo de aprendizagem, sem promessa de que todos os arquivos executem do início ao fim.
 
 Os dados de exemplo foram anonimizados para publicação. Os arquivos originais de estudo permanecem separados desta pasta.
+
+## Log de estudo
+
+Na sequência das práticas registradas:
+
+1. **Maior de dois:** leitura de inteiros, comparação com `if`/`elif`/`else` e tratamento da igualdade.
+2. **Validação de entrada:** repetição com `while True`, `continue` e tratamento de `ValueError`.
+3. **Faixa etária:** limites de intervalos, entradas fora das faixas e comparações encadeadas.
+4. **Contagem regressiva:** laços, condição de parada em 1 e validação de números positivos.
+5. **Calculadora de soma acumulada:** menu, inicialização e atualização de `total`, validação e organização dos blocos `try`/`except`.
+
+Essas práticas estão registradas em `programas-interativos/numeros.py`: os exercícios anteriores estão comentados e a calculadora está ativa. As pastas `exercicios-python`, `programas-interativos` e `utilitarios` reúnem também cópias dos demais arquivos de estudo; dados pessoais nos exemplos foram substituídos. O histórico de problemas e correções relatados está em [CHANGELOG.md](CHANGELOG.md).
