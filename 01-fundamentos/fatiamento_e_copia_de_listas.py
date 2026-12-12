@@ -1,7 +1,7 @@
 itens_pc = ["Teclado", "Mouse", "Monitor", "Notebook", "Headset", "Decoracao","Planta"]
 friends_pc = itens_pc[:]
 
-friends_pc.append("Viccino")
+friends_pc.append("PessoaB")
 
 for i in itens_pc[:]:
     print(i)

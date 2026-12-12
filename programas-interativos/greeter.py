@@ -86,7 +86,7 @@ def describe_city(name_city, name_country='Brasil'):
     print(f'{name_city} is located on: {name_country}')
 
 
-describe_city(name_city='joao Pessoa')
+describe_city(name_city='Cidade A')
 
 
 def dobro(x):
@@ -100,10 +100,10 @@ print(dobro(5))   # o 10 é usado na hora pelo print e depois some
 def register_formatted(first_name, second_name, mid_name=''): #Python interpreta strings vazias como True 
     #uma string vazia é quando nao se tem nenhum caracter e é definida com uma ou duas aspas, validada como um tipo str(string).
     if mid_name:
-        full_name = 'That is a fucking good Name ' +  first_name + " " + mid_name + " " + second_name
+        full_name = 'That is a really good name ' +  first_name + " " + mid_name + " " + second_name
         return full_name.title() # Coloquei o comando dentro de uma variavel para que pudesse atribuir methods, para formatação.
     else:
-        full_name = full_name = 'That is a fucking good Name ' +  first_name + " " + second_name
+        full_name = full_name = 'That is a really good name ' +  first_name + " " + second_name
         return full_name.title().rstrip()
 full_names = register_formatted(first_name='Alex', second_name='Souza')
 print(full_names)

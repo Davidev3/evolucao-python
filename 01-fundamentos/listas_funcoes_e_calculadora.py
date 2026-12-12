@@ -324,4 +324,4 @@ pizzas = ["Pepperoni", "Moda da casa", "Mussarela", "Bacon", "Portuguesa"]
 for pizza in pizzas:
     print(f"\n Eu gosto de pizza de {pizza.title()}")
 
-print("\t \n Eu realmente gosto muito de pizza, principalmente a moda da casa do Bobbis pizza!, porem nao posso negar que pizza me deixa mal...")
+print("\t \n Eu realmente gosto muito de pizza, principalmente a moda da casa!")

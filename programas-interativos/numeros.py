@@ -223,7 +223,7 @@ print(par_ou_impar(7))
 def get_formatted_city(f_country, l_city):
     """Junta país e cidade num único texto, com a inicial de cada palavra em maiúscula.
 
-    Ex.: ('brasil', 'joao Pessoa') -> 'Brasil, Joao Pessoa'
+    Ex.: ('brasil', 'cidade a') -> 'Brasil, Cidade A'
     """
     # O f-string monta o texto 'pais, cidade' e o método .title() coloca em
     # maiúscula a primeira letra de CADA palavra (e minúsculas o resto).
@@ -236,7 +236,7 @@ def get_formatted_city(f_country, l_city):
 
 # Aqui os argumentos são passados por NOME (argumentos nomeados / keyword arguments):
 # assim a ordem não importa e fica claro qual valor vai para qual parâmetro.
-print(get_formatted_city(f_country='brasil', l_city='joao Pessoa'))
+print(get_formatted_city(f_country='brasil', l_city='cidade a'))
 print(get_formatted_city(f_country='united states', l_city='Chicago'))
 
 
@@ -314,8 +314,8 @@ def greeting_user(names, new_name=None):
         print(f'Hello!, {name}')
 
 usernames = ['Alex', 'Joao', 'Fabricio']
-greeting_user(names=usernames,new_name='perereca')
-# A lista original agora também contém 'perereca', prova de que a função alterou o mesmo objeto.
+greeting_user(names=usernames,new_name='Maria')
+# A lista original agora também contém 'Maria', prova de que a função alterou o mesmo objeto.
 print(usernames)
 
 # Por que a lista de fora mudou? Em Python, passar uma lista para uma função
