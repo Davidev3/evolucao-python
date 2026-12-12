@@ -13,6 +13,7 @@ Os programas são exemplos independentes. Alguns pedem entrada no terminal, impr
 | `03-lacos-e-interacao` | Laços `while`, validação de entrada, perguntas ao usuário e funções de saudação. |
 | `04-programas-interativos` | Lista de compras e calculadoras usadas pelo terminal. |
 | `05-utilitarios` | Exemplo de notificação no Windows. |
+| [`06-funcoes-e-modulos`](06-funcoes-e-modulos/README.md) | Primeiro módulo próprio (`pizza.py`), as regras de imports do PEP 8, a notação de ponto e um pacote de exemplo (`loja/`). |
 
 ## Como explorar
 
@@ -22,11 +23,18 @@ Abra um arquivo de cada vez e leia os comentários junto com o código. Para exe
 python 04-programas-interativos/lista_de_compras.py
 ```
 
+Os exemplos de módulos importam arquivos vizinhos, então rode-os de dentro da própria pasta:
+
+```bash
+cd 06-funcoes-e-modulos
+python importando_modulos.py
+```
+
 O arquivo `05-utilitarios/notificacao_windows.py` depende do pacote `winotify` e do Windows. Os outros exemplos usam a biblioteca padrão do Python.
 
 ## Estado dos exercícios
 
-Este é um registro de estudos em andamento. Por exemplo, `02-condicionais-e-dicionarios/condicionais_e_adivinhacao.py` ainda tem um `break` fora de um laço e não compila. Há também exemplos com erros de execução ou fluxos incompletos. Eles estão aqui para mostrar o processo de aprendizagem, sem promessa de que todos os arquivos executem do início ao fim.
+Este é um registro de estudos em andamento. Por exemplo, `02-condicionais-e-dicionarios/condicionais_e_adivinhacao.py` ainda tem um `break` fora de um laço e não compila. Em `programas-interativos/numeros.py`, os erros que ainda existem (como usar `magicos` antes de criar a lista) estão marcados com `ATENÇÃO (BUG)` nos comentários. Há também exemplos com erros de execução ou fluxos incompletos. Eles estão aqui para mostrar o processo de aprendizagem, sem promessa de que todos os arquivos executem do início ao fim.
 
 Os dados de exemplo foram anonimizados para publicação. Os arquivos originais de estudo permanecem separados desta pasta.
 
@@ -39,5 +47,10 @@ Na sequência das práticas registradas:
 3. **Faixa etária:** limites de intervalos, entradas fora das faixas e comparações encadeadas.
 4. **Contagem regressiva:** laços, condição de parada em 1 e validação de números positivos.
 5. **Calculadora de soma acumulada:** menu, inicialização e atualização de `total`, validação e organização dos blocos `try`/`except`.
+6. **Funções que devolvem valores:** `return` (e o `None` implícito), `par_ou_impar`, `get_formatted_city` e argumentos nomeados.
+7. **Listas dentro de funções:** a função altera a lista original (as duas variáveis apontam para o mesmo objeto), e uma cópia com `lista[:]` protege a original.
+8. **`*args` e `**kwargs`:** quantidade variável de argumentos, reunidos numa tupla (`make_sanduiche`) ou num dicionário (`make_user`, `build_a_car`).
+9. **Álbuns no terminal:** `make_album` dentro de um `while` com saída por `"sair"` (`programas-interativos/artistas.py`).
+10. **Módulos:** primeiro `import` de um arquivo próprio e estudo do PEP 8 (`06-funcoes-e-modulos`).
 
-Essas práticas estão registradas em `programas-interativos/numeros.py`: os exercícios anteriores estão comentados e a calculadora está ativa. As pastas `exercicios-python`, `programas-interativos` e `utilitarios` reúnem também cópias dos demais arquivos de estudo; dados pessoais nos exemplos foram substituídos. O histórico de problemas e correções relatados está em [CHANGELOG.md](CHANGELOG.md).
+As práticas de 1 a 8 estão registradas em `programas-interativos/numeros.py`. Os exercícios antigos estão comentados, e cada bloco tem explicações nos comentários. As pastas `exercicios-python`, `programas-interativos` e `utilitarios` reúnem também cópias dos demais arquivos de estudo; dados pessoais nos exemplos foram substituídos. O histórico de problemas e correções relatados está em [CHANGELOG.md](CHANGELOG.md).
