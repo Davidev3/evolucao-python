@@ -13,7 +13,8 @@ Os programas são exemplos independentes. Alguns pedem entrada no terminal, impr
 | `03-lacos-e-interacao` | Laços `while`, validação de entrada, perguntas ao usuário e funções de saudação. |
 | `04-programas-interativos` | Lista de compras e calculadoras usadas pelo terminal. |
 | `05-utilitarios` | Exemplo de notificação no Windows. |
-| [`06-funcoes-e-modulos`](06-funcoes-e-modulos/README.md) | Primeiro módulo próprio (`pizza.py`), as regras de imports do PEP 8, a notação de ponto e um pacote de exemplo (`loja/`). |
+| [`06-funcoes-e-modulos`](06-funcoes-e-modulos/README.md) | Primeiro módulo próprio (`pizza.py`), controle de estoque com função, as formas de importar, as regras de imports do PEP 8, a notação de ponto e um pacote de exemplo (`loja/`). |
+| [`07-classes`](07-classes/README.md) | Primeira classe (`Dog`): `__init__`, `self`, atributos e métodos. |
 
 ## Como explorar
 
@@ -52,5 +53,8 @@ Na sequência das práticas registradas:
 8. **`*args` e `**kwargs`:** quantidade variável de argumentos, reunidos numa tupla (`make_sanduiche`) ou num dicionário (`make_user`, `build_a_car`).
 9. **Álbuns no terminal:** `make_album` dentro de um `while` com saída por `"sair"` (`programas-interativos/artistas.py`).
 10. **Módulos:** primeiro `import` de um arquivo próprio e estudo do PEP 8 (`06-funcoes-e-modulos`).
+11. **Estoque de bebidas:** dicionário alterado dentro de uma função, laço `while` com pergunta de continuar e `continue` para produto inexistente (`06-funcoes-e-modulos/funcoes.py`).
+12. **Formas de importar:** `import`, `from ... import`, apelidos com `as` e o `*` (`06-funcoes-e-modulos/modulofuncao.py`).
+13. **Classes:** primeira classe, com `__init__`, `self` e métodos (`07-classes`).
 
 As práticas de 1 a 8 estão registradas em `programas-interativos/numeros.py`. Os exercícios antigos estão comentados, e cada bloco tem explicações nos comentários. As pastas `exercicios-python`, `programas-interativos` e `utilitarios` reúnem também cópias dos demais arquivos de estudo; dados pessoais nos exemplos foram substituídos. O histórico de problemas e correções relatados está em [CHANGELOG.md](CHANGELOG.md).
