@@ -7,7 +7,9 @@ Nesta etapa comecei a separar o código em **módulos**: arquivos `.py` que guar
 | Arquivo | O que mostra |
 | --- | --- |
 | `pizza.py` | Módulo com a função `make_pizza(*topping, size, flavour)`, que usa `*args` e argumentos só nomeados. |
-| `making_pizza.py` | Meu primeiro `import`: usa o módulo `pizza` com `pizza.make_pizza(...)`. |
+| `making_pizza.py` | Meu primeiro `import`, agora com apelido: `import pizza as p` e `p.make_pizza(...)`. |
+| `funcoes.py` | Controle de estoque de bebidas: um dicionário passado para a função é alterado dentro de um `while`, com `continue` para produto inexistente. |
+| `modulofuncao.py` | As cinco formas de importar `funcoes.py`, com um comentário explicando cada uma. |
 | `importando_modulos.py` | Todas as formas de importar, organizadas como o PEP 8 pede. |
 | `loja/` | Pacote de exemplo para treinar a notação de ponto e o import relativo. |
 
@@ -15,6 +17,8 @@ Nesta etapa comecei a separar o código em **módulos**: arquivos `.py` que guar
 06-funcoes-e-modulos/
 ├── pizza.py
 ├── making_pizza.py
+├── funcoes.py
+├── modulofuncao.py
 ├── importando_modulos.py
 └── loja/
     ├── __init__.py   ← transforma a pasta em pacote
@@ -117,6 +121,12 @@ Use apelidos conhecidos e evite inventar abreviações.
 
 ### `if __name__ == "__main__":`
 O código dentro desse bloco só roda quando o arquivo é executado direto. Quando outro arquivo o importa, esse trecho é ignorado. Assim, um módulo pode ter exemplos de uso sem que eles rodem a cada import.
+
+**Visto na prática:** `modulofuncao.py` só importa `funcoes.py`, mas ao rodá-lo o programa de estoque começa a pedir vendas. Isso acontece porque a chamada `bebida_estoque(estoque)` está solta no fim de `funcoes.py`, e o `import` executa o arquivo. O programa roda **uma vez só**, mesmo com cinco imports: depois do primeiro, o Python reaproveita o módulo já carregado. Colocar a chamada dentro de `if __name__ == "__main__":` faria o import só trazer a função, sem executar o programa.
+
+**Pontos em aberto em `funcoes.py`:**
+- O estoque pode ficar negativo, porque falta checar `estoque[venda] == 0` antes de descontar. Uma versão com essa checagem está comentada no fim do arquivo.
+- Os três `if`/`elif` por bebida fazem a mesma coisa que `estoque[venda] -= 1` já faria sozinho.
 
 ---
 
